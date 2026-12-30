@@ -352,7 +352,7 @@ pub fn instantiate(channel_id: i32, instance_id: i32, uid: &str) -> Result<Modul
             .find(|e| e.desc.uid() == uid)
             .ok_or_else(|| format!("{uid} is not installed"))?;
         let (desc, file, builtin) = (entry.desc.clone(), entry.file.clone(), entry.builtin);
-        let plugin = start_instance(&file, &desc, builtin, None, host.rate_or_start())?
+        let plugin = start_instance(&file, &desc, builtin, None, host.rate_or_start())?;
         let (ids, infos, values) = param_list(&plugin);
         let state = plugin
             .lock()
