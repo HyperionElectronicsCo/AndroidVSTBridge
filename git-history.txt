@@ -1,0 +1,5 @@
+d4b24eb (HEAD -> feature/hupb-android-plugin-bridge, origin/feature/hupb-android-plugin-bridge) Add linux-vst3-to-android section to README
+6cd2b69 Document cross-platform VST/CLAP bridge and linux-vst3-to-android
+37f712d Boost Android plugin worker thread to URGENT_AUDIO priority and tune IPC deadline
+321a2dc Apply cargo fmt to HUPB plugin files
+c516fa8 Fix Android SDK setup in android-hupb.yml using pre-installed runner SDK

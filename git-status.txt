@@ -1,0 +1,14 @@
+## feature/hupb-android-plugin-bridge...origin/feature/hupb-android-plugin-bridge
+?? add_crash_logger.sh
+?? build_polymorph_with_x11_shim.sh
+?? build_single_file_vst3.sh
+?? bundle_self_contained_vst3.sh
+?? check_honeydew_vst3.sh
+?? complete_shim.sh
+?? extract_polymorph.sh
+?? finish_shim.sh
+?? fix_polymorph_for_honeydew.sh
+?? make_self_extracting_vst3.sh
+?? make_shim.sh
+?? patch_polymorph_android.sh
+?? strip_glibc_versions.py
